@@ -16,7 +16,7 @@
 <!-- VERSION_INFO_START -->
 | Component | Version |
 |-----------|---------|
-| **Ansible** | [`v2.22.0rc2`](https://github.com/ansible/ansible/releases/tag/v2.22.0rc2) |
+| **Ansible** | [`v2.22.0`](https://github.com/ansible/ansible/releases/tag/v2.22.0) |
 | **AWS CLI** | [`2.39.3`](https://github.com/aws/aws-cli/releases/tag/2.39.3) |
 | **AWS SAM CLI** | [`sam-cli-nightly`](https://github.com/aws/aws-sam-cli/releases/tag/sam-cli-nightly) |
 | **AWS session manager** | [`1.2.896.0`](https://github.com/aws/session-manager-plugin/releases/tag/1.2.896.0) |
@@ -34,7 +34,7 @@
 | **OpenTofu** | [`1.13.2`](https://github.com/opentofu/opentofu/releases/tag/v1.13.2) |
 | **Terragrunt** | [`v1.2.1`](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.1) |
 
-> 🔄 Last updated: 2026-11-01T21:18:21Z · [Build #410](https://github.com/stefanbosak/aws-cloud-tools/actions/runs/41350858595)
+> 🔄 Last updated: 2026-11-02T19:18:17Z · [Build #411](https://github.com/stefanbosak/aws-cloud-tools/actions/runs/41507748345)
 <!-- VERSION_INFO_END -->
 
 ---

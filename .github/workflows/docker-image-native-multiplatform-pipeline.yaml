@@ -18,7 +18,7 @@ on:
         description: 'ANSIBLE_CLI_VERSION'
         required: false
         type: string
-        default: 'v2.22.0rc2'
+        default: 'v2.22.0'
       AWS_CLI_VERSION:
         description: 'AWS_CLI_VERSION'
         required: false
