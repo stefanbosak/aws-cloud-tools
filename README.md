@@ -16,25 +16,25 @@
 <!-- VERSION_INFO_START -->
 | Component | Version |
 |-----------|---------|
-| **Ansible** | [`v2.22.0`](https://github.com/ansible/ansible/releases/tag/v2.22.0) |
-| **AWS CLI** | [`2.39.3`](https://github.com/aws/aws-cli/releases/tag/2.39.3) |
+| **Ansible** | [`v2.22.1`](https://github.com/ansible/ansible/releases/tag/v2.22.1) |
+| **AWS CLI** | [`2.45.0-credsd-preview`](https://github.com/aws/aws-cli/releases/tag/2.45.0-credsd-preview) |
 | **AWS SAM CLI** | [`sam-cli-nightly`](https://github.com/aws/aws-sam-cli/releases/tag/sam-cli-nightly) |
-| **AWS session manager** | [`1.2.896.0`](https://github.com/aws/session-manager-plugin/releases/tag/1.2.896.0) |
-| **AWS ECR Credential Helper** | [`0.12.0`](https://github.com/awslabs/amazon-ecr-credential-helper/releases/tag/v0.12.0) |
-| **cert-manager CLI** | [`v2.6.2`](https://github.com/cert-manager/cmctl/releases/tag/v2.6.2) |
-| **Helm** | [`v4.3.1`](https://github.com/helm/helm/releases/tag/v4.3.1) |
-| **K9s** | [`v0.51.0`](https://github.com/derailed/k9s/releases/tag/v0.51.0) |
-| **Kops** | [`v1.37.0-beta.1`](https://github.com/kubernetes/kops/releases/tag/v1.37.0-beta.1) |
-| **Kpt** | [`v1.0.2-pre.2`](https://github.com/kptdev/kpt/releases/tag/v1.0.2-pre.2) |
-| **Kubectl** | [`v1.38.0-alpha.3`](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-alpha.3) |
+| **AWS session manager** | [`1.2.936.0`](https://github.com/aws/session-manager-plugin/releases/tag/1.2.936.0) |
+| **AWS ECR Credential Helper** | [`0.13.0`](https://github.com/awslabs/amazon-ecr-credential-helper/releases/tag/v0.13.0) |
+| **cert-manager CLI** | [`v2.7.0`](https://github.com/cert-manager/cmctl/releases/tag/v2.7.0) |
+| **Helm** | [`v4.3.3`](https://github.com/helm/helm/releases/tag/v4.3.3) |
+| **K9s** | [`v0.60.0`](https://github.com/derailed/k9s/releases/tag/v0.60.0) |
+| **Kops** | [`v1.37.0`](https://github.com/kubernetes/kops/releases/tag/v1.37.0) |
+| **Kpt** | [`cli/v1.1.1`](https://github.com/kptdev/kpt/releases/tag/cli/v1.1.1) |
+| **Kubectl** | [`v1.38.0`](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0) |
 | **Kustomize** | [`5.8.3`](https://github.com/kubernetes-sigs/kustomize/releases/tag/kustomize/v5.8.3) |
-| **Sofka** | [`v0.34.0`](https://github.com/nklmilojevic/sofka/releases/tag/v0.34.0) |
-| **SwarmCLI** | [`v2.2.1`](https://github.com/Eldara-Tech/swarmcli/releases/tag/v2.2.1) |
-| **Terraform** | [`1.17.1`](https://github.com/hashicorp/terraform/releases/tag/v1.17.1) |
-| **OpenTofu** | [`1.13.2`](https://github.com/opentofu/opentofu/releases/tag/v1.13.2) |
-| **Terragrunt** | [`v1.2.1`](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.1) |
+| **Sofka** | [`v0.44.1`](https://github.com/nklmilojevic/sofka/releases/tag/v0.44.1) |
+| **SwarmCLI** | [`v2.7.0`](https://github.com/Eldara-Tech/swarmcli/releases/tag/v2.7.0) |
+| **Terraform** | [`1.17.3`](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) |
+| **OpenTofu** | [`1.13.14`](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) |
+| **Terragrunt** | [`v1.3.0-rc1`](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.3.0-rc1) |
 
-> 🔄 Last updated: 2026-11-02T19:18:17Z · [Build #411](https://github.com/stefanbosak/aws-cloud-tools/actions/runs/41507748345)
+> 🔄 Last updated: 2026-12-29T11:51:49Z · [Build #524](https://github.com/stefanbosak/aws-cloud-tools/actions/runs/52514262826)
 <!-- VERSION_INFO_END -->
 
 ---
