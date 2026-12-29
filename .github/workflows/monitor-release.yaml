@@ -20,7 +20,7 @@ jobs:
           projects: |
             [
               {"owner":"ansible","repo":"ansible"},
-              {"owner":"aws","repo":"aws-cli"},
+              {"owner":"aws","repo":"aws-cli","preferlatest": true},
               {"owner":"aws","repo":"aws-sam-cli"},
               {"owner":"aws","repo":"session-manager-plugin"},
               {"owner":"awslabs","repo":"amazon-ecr-credential-helper"},
