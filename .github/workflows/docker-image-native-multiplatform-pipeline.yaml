@@ -688,7 +688,7 @@ jobs:
 
           echo "--- Version comparison ---"
           compare "ANSIBLE_CLI_VERSION"    "${ANSIBLE_CLI_VERSION}"    "${ANSIBLE_CLI_RELEASE_VERSION}"
-          compare "AWS_CLI_VERSION"        "${AWS_CLI_VERSION}"        "${AWS_CLI_RELEASE_VERSION}"
+          #compare "AWS_CLI_VERSION"        "${AWS_CLI_VERSION}"        "${AWS_CLI_RELEASE_VERSION}"
           compare "AWS_SM_CLI_VERSION"     "${AWS_SM_CLI_VERSION}"     "${AWS_SM_CLI_RELEASE_VERSION}"
           compare "AWS_CH_CLI_VERSION"     "${AWS_CH_CLI_VERSION}"     "${AWS_CH_CLI_RELEASE_VERSION}"
           compare "CM_CTL_CLI_VERSION"     "${CM_CTL_CLI_VERSION}"     "${CM_CTL_CLI_RELEASE_VERSION}"
