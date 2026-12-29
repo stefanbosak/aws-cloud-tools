@@ -34,7 +34,7 @@
 | **OpenTofu** | [`1.13.14`](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) |
 | **Terragrunt** | [`v1.3.0-rc1`](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.3.0-rc1) |
 
-> 🔄 Last updated: 2026-12-29T11:51:49Z · [Build #524](https://github.com/stefanbosak/aws-cloud-tools/actions/runs/52514262826)
+> 🔄 Last updated: 2026-12-29T22:43:51Z · [Build #525](https://github.com/stefanbosak/aws-cloud-tools/actions/runs/52629140258)
 <!-- VERSION_INFO_END -->
 
 ---
