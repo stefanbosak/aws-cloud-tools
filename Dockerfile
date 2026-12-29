@@ -122,7 +122,7 @@ WORKDIR "${WORKSPACE_ROOT_DIR}"
 
 # download AWS CLI, AWS session-manager-plugin, AWS credential helper plugin
 RUN mkdir -p "/usr/local/bin" && \
-    uri=$(echo "https://awscli.amazonaws.com/awscli-exe-${TARGETOS}-${TARGETARCH}-${AWS_CLI_VERSION}.zip" | sed -e 's/amd64/x86_64/g' -e 's/arm64/aarch64/g') && curl -sSL "${uri}" -o "awscli.zip" && \
+    uri=$(echo "https://github.com/aws/aws-cli/releases/download/${AWS_CLI_VERSION}/aws-${TARGETOS}-${TARGETARCH}.zip" | sed -e 's/amd64/x86_64/g') && curl -sSL "${uri}" -o "awscli.zip" && \
     uri=$(echo "https://s3.amazonaws.com/session-manager-downloads/plugin/${AWS_SM_CLI_VERSION}/ubuntu_${TARGETARCH}/session-manager-plugin.deb" | sed -e 's/amd64/64bit/g') && curl -sSLO "${uri}" && \
     curl -sSL "https://amazon-ecr-credential-helper-releases.s3.us-east-2.amazonaws.com/${AWS_CH_CLI_VERSION}/linux-${TARGETARCH}/docker-credential-ecr-login" -o "/usr/local/bin/docker-credential-ecr-login" && \
     chmod a+x "/usr/local/bin/docker-credential-ecr-login"
