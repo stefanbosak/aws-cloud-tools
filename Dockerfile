@@ -129,7 +129,7 @@ RUN mkdir -p "/usr/local/bin" && \
 
 # install AWS CLI, AWS session-manager-plugin
 RUN mkdir -v "${WORKSPACE_ROOT_DIR}/awscli" && unzip "awscli.zip" -d "${WORKSPACE_ROOT_DIR}/awscli" && \
-    unzip "${WORKSPACE_ROOT_DIR}/awscl/awscli-exe-*.zip" -d "${WORKSPACE_ROOT_DIR}/awscli" && \
+    unzip "${WORKSPACE_ROOT_DIR}/awscli/awscli-exe-*.zip" -d "${WORKSPACE_ROOT_DIR}/awscli" && \
     "${WORKSPACE_ROOT_DIR}/awscli/aws/install" --install-dir "/usr/local/aws-cli" --bin-dir "/usr/local/bin" && \
     ar x "${WORKSPACE_ROOT_DIR}/session-manager-plugin.deb" && \
     tar -xvf data.tar.gz -C "${WORKSPACE_ROOT_DIR}" && \
