@@ -40,12 +40,29 @@ run() {
     fi
   fi
 
+  # docker options and limits
+  CPU_LIMIT="$(($(nproc) / 2))"
+  MEMORY_LIMIT="$(($(free -k | awk '/^Mem:/{print $NF}')/2))k"
+  PID_LIMIT=500
+
+  if [ -e "/dev/dri" ]; then
+    GPU_OPTIONS='all,"capabilities=gpu"'
+    GPU_ARGS=(--gpus "${GPU_OPTIONS}")
+  fi
+
   # pull up-to-date image and start CLI tool
-  docker run --quiet --rm -it --pull=always --cpus=4 --memory=1G \
+  docker run --quiet --rm -it --pull=always \
+    --cpus="${CPU_LIMIT}" \
+    --memory="${MEMORY_LIMIT}" \
+    --memory-swap="${MEMORY_LIMIT}" \
+    --memory-reservation="256M" \
+    "${GPU_ARGS[@]}" \
+    --pids-limit=${PID_LIMIT} \
     --group-add "${DOCKER_GID}" \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v "${HOME}/workspace:/workspace" \
     -v "${HOME}/.docker:/home/${USER}/.docker:ro" \
+    -v "${HOME}/.docker/mcp:/home/${USER}/.docker/mcp" \
     -w "/workspace" \
     "${CONTAINER_IMAGE}" \
     "${@}"
