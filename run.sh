@@ -41,7 +41,7 @@ run() {
   fi
 
   # docker options and limits
-  CPU_LIMIT="$(($(nproc) / 2))"
+  CPU_LIMIT="$(($(nproc) / 2 + 1))"
   MEMORY_LIMIT="$(($(free -k | awk '/^Mem:/{print $NF}')/2))k"
   PID_LIMIT=500
 
@@ -52,6 +52,10 @@ run() {
 
   # pull up-to-date image and start CLI tool
   docker run --quiet --rm -it --pull=always \
+    --shm-size=1G \
+    --cap-drop=ALL \
+    --ulimit core=0 \
+    --security-opt no-new-privileges \
     --cpus="${CPU_LIMIT}" \
     --memory="${MEMORY_LIMIT}" \
     --memory-swap="${MEMORY_LIMIT}" \
