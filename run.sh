@@ -51,7 +51,7 @@ run() {
   fi
 
   # pull up-to-date image and start CLI tool
-  docker run --quiet --rm -it --pull=always \
+  docker run --init --quiet --rm -it --pull=always \
     --shm-size=1G \
     --cap-drop=ALL \
     --ulimit core=0 \
